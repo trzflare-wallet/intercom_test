@@ -1,0 +1,15 @@
+{
+  "originHash" : "b851377951b36eb9848e70491b4e3b093ec6dafb1d08aa3836e7c2b661df42f9",
+  "pins" : [
+    {
+      "identity" : "intercom-ios-sp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/intercom/intercom-ios-sp",
+      "state" : {
+        "revision" : "efc993e7c5225e34213893f25451af4e69bece92",
+        "version" : "18.6.3"
+      }
+    }
+  ],
+  "version" : 3
+}

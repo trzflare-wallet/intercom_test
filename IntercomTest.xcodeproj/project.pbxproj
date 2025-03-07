@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		087DAA972D7B028D0061A4EC /* Intercom in Frameworks */ = {isa = PBXBuildFile; productRef = 087DAA962D7B028D0061A4EC /* Intercom */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		087DAA832D7B01F70061A4EC /* IntercomTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IntercomTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				087DAA972D7B028D0061A4EC /* Intercom in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = IntercomTest;
 			packageProductDependencies = (
+				087DAA962D7B028D0061A4EC /* Intercom */,
 			);
 			productName = IntercomTest;
 			productReference = 087DAA832D7B01F70061A4EC /* IntercomTest.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 087DAA7A2D7B01F70061A4EC;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				087DAA952D7B028D0061A4EC /* XCRemoteSwiftPackageReference "intercom-ios-sp" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 087DAA842D7B01F70061A4EC /* Products */;
 			projectDirPath = "";
@@ -339,6 +348,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		087DAA952D7B028D0061A4EC /* XCRemoteSwiftPackageReference "intercom-ios-sp" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/intercom/intercom-ios-sp";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 18.6.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		087DAA962D7B028D0061A4EC /* Intercom */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 087DAA952D7B028D0061A4EC /* XCRemoteSwiftPackageReference "intercom-ios-sp" */;
+			productName = Intercom;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 087DAA7B2D7B01F70061A4EC /* Project object */;
 }
