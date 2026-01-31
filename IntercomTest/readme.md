@@ -44,7 +44,7 @@ let appId = "your_real_intercom_app_id"
 
 ## Running the App
 
-1.  Open the project in Xcode:
+1.  Open the trezoa in Xcode:
     
     ```
     open IntercomTest.xcodeproj
